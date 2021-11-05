@@ -1,6 +1,6 @@
 # scratchstats
 ## Introducing
-scratchstats is an Open-source website to connect to the AcratchAPI. It can used to get the stats of projects, ~~users, and even studios~~.
+scratchstats is an Open-source website to connect to the AcratchAPI. It can used to get the stats of projects, users, and even studios.
 
 ## Getting started
 ~~As a normal user, head over to the homepage and enter the ID of the thing that you want to see the stats from!~~ 
